@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-28T18:23:56.727Z",
+  "updatedAt": "2026-11-28T23:48:00.759Z",
   "totalHeadlines": 160,
   "bullish": 10,
-  "bearish": 14,
-  "mixed": 136,
-  "avgSentiment": 54,
+  "bearish": 17,
+  "mixed": 133,
+  "avgSentiment": 53,
   "marketRead": "News is mixed",
   "symbolsTracked": [
     "SPY",
@@ -37,12 +37,12 @@
     "PDD",
     "MS",
     "TEAM",
-    "LTC-USD",
-    "AVAX-USD",
     "SBUX",
     "BABA",
-    "MU",
-    "MRVL"
+    "ELV",
+    "GM",
+    "CAT",
+    "MU"
   ],
   "headlines": [
     {
@@ -298,6 +298,111 @@
       "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
     },
     {
+      "symbol": "IWM",
+      "assetType": "stock",
+      "name": "iShares Russell 2000 ETF",
+      "title": "Stock Market Today: Markets Off to a Strong Black Friday Start",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-markets-off-150313752.html",
+      "publishedAt": "2026-11-27T15:03:13.000Z",
+      "sentiment": {
+        "score": 63,
+        "label": "mixed",
+        "positiveHits": 1,
+        "negativeHits": 0
+      },
+      "aiScore": 36,
+      "confidence": 62,
+      "price": 273.79,
+      "changePct": 1.8298806114479174,
+      "signal": "peak",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "IWM",
+      "assetType": "stock",
+      "name": "iShares Russell 2000 ETF",
+      "title": "iShares Russell 2000 (IWM) Adds Community Financial and Hope Bancorp on Nov. 25",
+      "publisher": "GuruFocus.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-iwm-adds-110405784.html",
+      "publishedAt": "2026-11-27T11:04:05.000Z",
+      "sentiment": {
+        "score": 37,
+        "label": "bearish",
+        "positiveHits": 0,
+        "negativeHits": 1
+      },
+      "aiScore": 36,
+      "confidence": 62,
+      "price": 273.79,
+      "changePct": 1.8298806114479174,
+      "signal": "peak",
+      "prediction": "Bearish news plus peak-risk price action. Be careful chasing this until the chart cools down."
+    },
+    {
+      "symbol": "IWM",
+      "assetType": "stock",
+      "name": "iShares Russell 2000 ETF",
+      "title": "How to Turn Small-Cap Volatility Into a 14% Yield with Monthly Payouts",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/options/articles/turn-small-cap-volatility-14-171516538.html",
+      "publishedAt": "2026-11-26T17:15:16.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 36,
+      "confidence": 62,
+      "price": 273.79,
+      "changePct": 1.8298806114479174,
+      "signal": "peak",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "IWM",
+      "assetType": "stock",
+      "name": "iShares Russell 2000 ETF",
+      "title": "iShares Russell 2000 (IWM) Sells $3.0 Million More Glaukos on Tuesday",
+      "publisher": "GuruFocus.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-iwm-sells-110425571.html",
+      "publishedAt": "2026-11-26T11:04:25.000Z",
+      "sentiment": {
+        "score": 37,
+        "label": "bearish",
+        "positiveHits": 0,
+        "negativeHits": 1
+      },
+      "aiScore": 36,
+      "confidence": 62,
+      "price": 273.79,
+      "changePct": 1.8298806114479174,
+      "signal": "peak",
+      "prediction": "Bearish news plus peak-risk price action. Be careful chasing this until the chart cools down."
+    },
+    {
+      "symbol": "AAPL",
+      "assetType": "stock",
+      "name": "Apple Inc.",
+      "title": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html",
+      "publishedAt": "2026-11-28T22:08:07.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 45,
+      "confidence": 62,
+      "price": 358.54,
+      "changePct": 0.8324427695596031,
+      "signal": "momentum",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
       "symbol": "AAPL",
       "assetType": "stock",
       "name": "Apple Inc.",
@@ -352,27 +457,6 @@
         "label": "mixed",
         "positiveHits": 0,
         "negativeHits": 0
-      },
-      "aiScore": 45,
-      "confidence": 62,
-      "price": 358.54,
-      "changePct": 0.8324427695596031,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "AAPL",
-      "assetType": "stock",
-      "name": "Apple Inc.",
-      "title": "Apple’s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-coo-now-filed-sell-121837915.html",
-      "publishedAt": "2026-11-28T12:18:37.000Z",
-      "sentiment": {
-        "score": 37,
-        "label": "bearish",
-        "positiveHits": 0,
-        "negativeHits": 1
       },
       "aiScore": 45,
       "confidence": 62,
@@ -469,52 +553,10 @@
       "symbol": "NVDA",
       "assetType": "stock",
       "name": "NVIDIA Corporation",
-      "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-costco-beating-p-500-180502630.html",
-      "publishedAt": "2026-11-28T18:05:02.000Z",
-      "sentiment": {
-        "score": 76,
-        "label": "bullish",
-        "positiveHits": 2,
-        "negativeHits": 0
-      },
-      "aiScore": 58,
-      "confidence": 72,
-      "price": 150.49,
-      "changePct": 0.7970529135967834,
-      "signal": "momentum",
-      "prediction": "News tone is bullish and price action is already firm. Watch for continuation above $150.62."
-    },
-    {
-      "symbol": "NVDA",
-      "assetType": "stock",
-      "name": "NVIDIA Corporation",
-      "title": "CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-down-40-once-lifetime-175002873.html",
-      "publishedAt": "2026-11-28T17:50:02.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 58,
-      "confidence": 72,
-      "price": 150.49,
-      "changePct": 0.7970529135967834,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "NVDA",
-      "assetType": "stock",
-      "name": "NVIDIA Corporation",
-      "title": "4 ETFs I'm Holding for the Next 20 Years -- Even If the Market Crashes",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/4-etfs-im-holding-next-173502105.html",
-      "publishedAt": "2026-11-28T17:35:02.000Z",
+      "title": "Jensen Huang Won Over His Wife of 41 Years When He Was Only 17 With 'Do You Want to See My Homework?' and a CEO Promise",
+      "publisher": "Benzinga",
+      "link": "https://finance.yahoo.com/technology/articles/jensen-huang-won-over-wife-193443716.html",
+      "publishedAt": "2026-11-28T19:34:43.000Z",
       "sentiment": {
         "score": 50,
         "label": "mixed",
@@ -532,10 +574,10 @@
       "symbol": "NVDA",
       "assetType": "stock",
       "name": "NVIDIA Corporation",
-      "title": "Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-back-5-ai-stocks-173347195.html",
-      "publishedAt": "2026-11-28T17:33:47.000Z",
+      "title": "Prediction: This Will Be Anthropic Stock's Price in 1 Year",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-anthropic-stocks-price-1-185002096.html",
+      "publishedAt": "2026-11-28T18:50:02.000Z",
       "sentiment": {
         "score": 50,
         "label": "mixed",
@@ -548,6 +590,69 @@
       "changePct": 0.7970529135967834,
       "signal": "momentum",
       "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "NVDA",
+      "assetType": "stock",
+      "name": "NVIDIA Corporation",
+      "title": "Anthropic Is Headed for the Nasdaq-100. Here's What That Means for QQQ Investors.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/anthropic-headed-nasdaq-100-heres-184151839.html",
+      "publishedAt": "2026-11-28T18:41:51.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 58,
+      "confidence": 72,
+      "price": 150.49,
+      "changePct": 0.7970529135967834,
+      "signal": "momentum",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "NVDA",
+      "assetType": "stock",
+      "name": "NVIDIA Corporation",
+      "title": "Nvidia's $950 billion comeback hides a 2028 retirement test",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidias-950-billion-comeback-hides-183300690.html",
+      "publishedAt": "2026-11-28T18:33:00.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 58,
+      "confidence": 72,
+      "price": 150.49,
+      "changePct": 0.7970529135967834,
+      "signal": "momentum",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "TSLA",
+      "assetType": "stock",
+      "name": "Tesla, Inc.",
+      "title": "Billionaire Izzy Englander’s Millennium Cut Its SpaceX Shares 89% to 1.9 Million",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/billionaire-izzy-englander-millennium-cut-200729535.html",
+      "publishedAt": "2026-11-28T20:07:29.000Z",
+      "sentiment": {
+        "score": 37,
+        "label": "bearish",
+        "positiveHits": 0,
+        "negativeHits": 1
+      },
+      "aiScore": 37,
+      "confidence": 62,
+      "price": 400,
+      "changePct": 5.224391013837011,
+      "signal": "peak",
+      "prediction": "Bearish news plus peak-risk price action. Be careful chasing this until the chart cools down."
     },
     {
       "symbol": "TSLA",
@@ -603,27 +708,6 @@
         "score": 63,
         "label": "mixed",
         "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 37,
-      "confidence": 62,
-      "price": 400,
-      "changePct": 5.224391013837011,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "TSLA",
-      "assetType": "stock",
-      "name": "Tesla, Inc.",
-      "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
-      "publisher": "Investor's Business Daily",
-      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-what-to-do.html",
-      "publishedAt": "2026-11-28T14:13:00.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
         "negativeHits": 0
       },
       "aiScore": 37,
@@ -805,6 +889,27 @@
       "symbol": "GOOGL",
       "assetType": "stock",
       "name": "Alphabet Inc.",
+      "title": "Gemini Neon Predicts XRP’s Price for the End of 2027",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/gemini-neon-predicts-xrp-price-230742371.html",
+      "publishedAt": "2026-11-28T23:07:42.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 39,
+      "confidence": 62,
+      "price": 274.96,
+      "changePct": 0.6810692054192445,
+      "signal": "momentum",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "GOOGL",
+      "assetType": "stock",
+      "name": "Alphabet Inc.",
       "title": "Spelling Out Intrinsic Value Using the Alphabet",
       "publisher": "Motley Fool",
       "link": "https://finance.yahoo.com/markets/stocks/articles/spelling-intrinsic-value-using-alphabet-172002666.html",
@@ -851,27 +956,6 @@
       "publisher": "24/7 Wall St.",
       "link": "https://finance.yahoo.com/markets/crypto/articles/gemini-neon-names-bitcoin-could-152702216.html",
       "publishedAt": "2026-11-28T15:27:02.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 39,
-      "confidence": 62,
-      "price": 274.96,
-      "changePct": 0.6810692054192445,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "GOOGL",
-      "assetType": "stock",
-      "name": "Alphabet Inc.",
-      "title": "“AI Does Not Exist as We Know It Without Reddit”: So Why Is Reddit Down 11% in a Week?",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-does-not-exist-know-152016321.html",
-      "publishedAt": "2026-11-28T15:20:16.000Z",
       "sentiment": {
         "score": 50,
         "label": "mixed",
@@ -1235,12 +1319,12 @@
         "positiveHits": 0,
         "negativeHits": 0
       },
-      "aiScore": 85,
+      "aiScore": 47,
       "confidence": 72,
-      "price": 59380.03,
-      "changePct": -0.8118722883845417,
-      "signal": "dip",
-      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
+      "price": 59307.71,
+      "changePct": -0.9326752821874078,
+      "signal": "watch",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
     },
     {
       "symbol": "EOG",
@@ -2167,13 +2251,13 @@
       "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
     },
     {
-      "symbol": "LTC-USD",
-      "assetType": "crypto",
-      "name": "Litecoin USD",
-      "title": "Here Is What $100,000 in These 5 Monthly Dividend Stocks Pays Every Month",
+      "symbol": "TEAM",
+      "assetType": "stock",
+      "name": "Atlassian Corporation",
+      "title": "FIG Stock Could Surprise Wall Street as Figma Pushes Deeper Into AI and Code",
       "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/real-estate/articles/100-000-5-monthly-dividend-150312241.html",
-      "publishedAt": "2026-11-28T15:03:12.000Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/fig-stock-could-surprise-wall-160323914.html",
+      "publishedAt": "2026-11-28T16:03:23.000Z",
       "sentiment": {
         "score": 50,
         "label": "mixed",
@@ -2181,20 +2265,20 @@
         "negativeHits": 0
       },
       "aiScore": 86,
-      "confidence": 72,
-      "price": 43.608,
-      "changePct": -3.3077258896424393,
+      "confidence": 54,
+      "price": 145.95,
+      "changePct": 1.0804072304176207,
       "signal": "dip",
-      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
     },
     {
-      "symbol": "LTC-USD",
-      "assetType": "crypto",
-      "name": "Litecoin USD",
-      "title": "Your Bills Come Every Month. These 5 Dividend Stocks Pay That Way, Too",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bills-come-every-month-5-130328800.html",
-      "publishedAt": "2026-11-27T13:03:28.000Z",
+      "symbol": "TEAM",
+      "assetType": "stock",
+      "name": "Atlassian Corporation",
+      "title": "Mike Cannon-Brookes on the string of accidents that created $35 billion Atlassian: ‘Don’t copy our story … It’s not a model for how to do things’",
+      "publisher": "Fortune",
+      "link": "https://finance.yahoo.com/technology/articles/mike-cannon-brookes-string-accidents-094242125.html",
+      "publishedAt": "2026-11-27T09:42:42.000Z",
       "sentiment": {
         "score": 50,
         "label": "mixed",
@@ -2202,116 +2286,53 @@
         "negativeHits": 0
       },
       "aiScore": 86,
-      "confidence": 72,
-      "price": 43.608,
-      "changePct": -3.3077258896424393,
+      "confidence": 54,
+      "price": 145.95,
+      "changePct": 1.0804072304176207,
       "signal": "dip",
-      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
     },
     {
-      "symbol": "LTC-USD",
-      "assetType": "crypto",
-      "name": "Litecoin USD",
-      "title": "Huntington Adjusts Price Target on LTC Properties to $50 From $49.50, Maintains Outperform Rating",
+      "symbol": "TEAM",
+      "assetType": "stock",
+      "name": "Atlassian Corporation",
+      "title": "Atlassian Insider Bought Shares Worth $1,870,871, According to a Recent SEC Filing",
       "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/huntington-adjusts-price-target-ltc-100701188.html",
-      "publishedAt": "2026-11-27T10:07:01.000Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/atlassian-insider-bought-shares-worth-214948714.html",
+      "publishedAt": "2026-11-24T21:49:48.000Z",
       "sentiment": {
-        "score": 63,
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 86,
+      "confidence": 54,
+      "price": 145.95,
+      "changePct": 1.0804072304176207,
+      "signal": "dip",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "TEAM",
+      "assetType": "stock",
+      "name": "Atlassian Corporation",
+      "title": "Did The Sell-Off Punish Salesforce For Slow Growth?",
+      "publisher": "Trefis",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/did-sell-off-punish-salesforce-132712614.html",
+      "publishedAt": "2026-11-24T13:27:12.000Z",
+      "sentiment": {
+        "score": 50,
         "label": "mixed",
         "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 86,
-      "confidence": 72,
-      "price": 43.608,
-      "changePct": -3.3077258896424393,
-      "signal": "dip",
-      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
-    },
-    {
-      "symbol": "LTC-USD",
-      "assetType": "crypto",
-      "name": "Litecoin USD",
-      "title": "Fidelity Adds Aave, Chainlink and Uniswap to Its Crypto Trading Platform",
-      "publisher": "CryptoProwl",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/fidelity-adds-aave-chainlink-uniswap-161100942.html",
-      "publishedAt": "2026-11-24T16:11:00.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 86,
-      "confidence": 72,
-      "price": 43.608,
-      "changePct": -3.3077258896424393,
-      "signal": "dip",
-      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
-    },
-    {
-      "symbol": "AVAX-USD",
-      "assetType": "crypto",
-      "name": "Avalanche USD",
-      "title": "AVAX One Technology Ltd (AVX) (Q3 2026) Earnings Call Highlights: Revenue Surges Fourfold as ...",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/avax-one-technology-ltd-avx-010110975.html",
-      "publishedAt": "2026-11-20T01:01:10.000Z",
-      "sentiment": {
-        "score": 76,
-        "label": "bullish",
-        "positiveHits": 2,
-        "negativeHits": 0
-      },
-      "aiScore": 85,
-      "confidence": 72,
-      "price": 6.425,
-      "changePct": -2.717102985885412,
-      "signal": "dip",
-      "prediction": "Bullish news is landing during a dip. This can become interesting if buyers reclaim $6.466."
-    },
-    {
-      "symbol": "AVAX-USD",
-      "assetType": "crypto",
-      "name": "Avalanche USD",
-      "title": "Top Premarket Gainers",
-      "publisher": "MT Newswires",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-121901288.html",
-      "publishedAt": "2026-11-19T12:19:01.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 85,
-      "confidence": 72,
-      "price": 6.425,
-      "changePct": -2.717102985885412,
-      "signal": "dip",
-      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
-    },
-    {
-      "symbol": "AVAX-USD",
-      "assetType": "crypto",
-      "name": "Avalanche USD",
-      "title": "AVAX One Repurchases 710,000 Shares After Erasing Convertible Debt",
-      "publisher": "CryptoProwl",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/avax-one-repurchases-710-000-225600866.html",
-      "publishedAt": "2026-11-10T22:56:00.000Z",
-      "sentiment": {
-        "score": 37,
-        "label": "bearish",
-        "positiveHits": 0,
         "negativeHits": 1
       },
-      "aiScore": 85,
-      "confidence": 72,
-      "price": 6.425,
-      "changePct": -2.717102985885412,
+      "aiScore": 86,
+      "confidence": 54,
+      "price": 145.95,
+      "changePct": 1.0804072304176207,
       "signal": "dip",
-      "prediction": "Bad news and a falling setup. Wait for a clear bounce before treating it as a dip opportunity."
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
     },
     {
       "symbol": "SBUX",
@@ -2461,6 +2482,174 @@
       "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
     },
     {
+      "symbol": "ELV",
+      "assetType": "stock",
+      "name": "Elevance Health, Inc.",
+      "title": "Down 15% in November, Is It Time to Buy the UnitedHealth Stock Dip?",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/healthcare/articles/down-15-november-time-buy-160726337.html",
+      "publishedAt": "2026-11-27T16:07:26.000Z",
+      "sentiment": {
+        "score": 63,
+        "label": "mixed",
+        "positiveHits": 1,
+        "negativeHits": 0
+      },
+      "aiScore": 83,
+      "confidence": 62,
+      "price": 393.22,
+      "changePct": 0.9032589171157399,
+      "signal": "dip",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "ELV",
+      "assetType": "stock",
+      "name": "Elevance Health, Inc.",
+      "title": "Could CMS' Proposed Star Ratings Changes Slow ELV's MA Recovery?",
+      "publisher": "Zacks",
+      "link": "https://finance.yahoo.com/healthcare/articles/could-cms-proposed-star-ratings-110600684.html",
+      "publishedAt": "2026-11-26T11:06:00.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 83,
+      "confidence": 62,
+      "price": 393.22,
+      "changePct": 0.9032589171157399,
+      "signal": "dip",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "ELV",
+      "assetType": "stock",
+      "name": "Elevance Health, Inc.",
+      "title": "How Much Could You Lose In UnitedHealth Stock?",
+      "publisher": "Trefis",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/much-could-lose-unitedhealth-stock-211159545.html",
+      "publishedAt": "2026-11-24T21:11:59.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 83,
+      "confidence": 62,
+      "price": 393.22,
+      "changePct": 0.9032589171157399,
+      "signal": "dip",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "ELV",
+      "assetType": "stock",
+      "name": "Elevance Health, Inc.",
+      "title": "How Big Could CVS Health Stock's Next Fall Be?",
+      "publisher": "Trefis",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/big-could-cvs-health-stocks-171451940.html",
+      "publishedAt": "2026-11-24T17:14:51.000Z",
+      "sentiment": {
+        "score": 37,
+        "label": "bearish",
+        "positiveHits": 0,
+        "negativeHits": 1
+      },
+      "aiScore": 83,
+      "confidence": 62,
+      "price": 393.22,
+      "changePct": 0.9032589171157399,
+      "signal": "dip",
+      "prediction": "Bad news and a falling setup. Wait for a clear bounce before treating it as a dip opportunity."
+    },
+    {
+      "symbol": "CAT",
+      "assetType": "stock",
+      "name": "Caterpillar Inc.",
+      "title": "Caterpillar vs. Corning: Which Industrials Stock Is a Better Buy for 2027?",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-vs-corning-industrials-stock-180102901.html",
+      "publishedAt": "2026-11-28T18:01:02.000Z",
+      "sentiment": {
+        "score": 63,
+        "label": "mixed",
+        "positiveHits": 1,
+        "negativeHits": 0
+      },
+      "aiScore": 82,
+      "confidence": 62,
+      "price": 561.74,
+      "changePct": 3.3199065644025,
+      "signal": "dip",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "CAT",
+      "assetType": "stock",
+      "name": "Caterpillar Inc.",
+      "title": "Caterpillar Soars 10% in a Week as Jensen Huang’s Return Revives the AI Trade. Is It Still a Buy?",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-soars-10-week-jensen-103919637.html",
+      "publishedAt": "2026-11-28T10:39:19.000Z",
+      "sentiment": {
+        "score": 63,
+        "label": "mixed",
+        "positiveHits": 1,
+        "negativeHits": 0
+      },
+      "aiScore": 82,
+      "confidence": 62,
+      "price": 561.74,
+      "changePct": 3.3199065644025,
+      "signal": "dip",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "CAT",
+      "assetType": "stock",
+      "name": "Caterpillar Inc.",
+      "title": "Caterpillar is quietly making plans for a bigger 2027",
+      "publisher": "TheStreet",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-quietly-making-plans-bigger-194700131.html",
+      "publishedAt": "2026-11-27T19:47:00.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 82,
+      "confidence": 62,
+      "price": 561.74,
+      "changePct": 3.3199065644025,
+      "signal": "dip",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "CAT",
+      "assetType": "stock",
+      "name": "Caterpillar Inc.",
+      "title": "Caterpillar (CAT) Stock May Be 44% Below Fair Value Despite AI Sell Off",
+      "publisher": "Simply Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-stock-may-44-181003127.html",
+      "publishedAt": "2026-11-27T18:10:03.000Z",
+      "sentiment": {
+        "score": 37,
+        "label": "bearish",
+        "positiveHits": 0,
+        "negativeHits": 1
+      },
+      "aiScore": 82,
+      "confidence": 62,
+      "price": 561.74,
+      "changePct": 3.3199065644025,
+      "signal": "dip",
+      "prediction": "Bad news and a falling setup. Wait for a clear bounce before treating it as a dip opportunity."
+    },
+    {
       "symbol": "MU",
       "assetType": "stock",
       "name": "Micron Technology, Inc.",
@@ -2506,6 +2695,27 @@
       "symbol": "MU",
       "assetType": "stock",
       "name": "Micron Technology, Inc.",
+      "title": "Trump Account Contributions Are Coming Soon. Is Your Company on the List?",
+      "publisher": "Barrons.com",
+      "link": "https://finance.yahoo.com/m/9072178d-e869-3e6b-b9f4-dc0e62d4e1b6/trump-account-contributions.html",
+      "publishedAt": "2026-11-28T17:05:00.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 26,
+      "confidence": 54,
+      "price": 646.95,
+      "changePct": 7.600831600831609,
+      "signal": "peak",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "MU",
+      "assetType": "stock",
+      "name": "Micron Technology, Inc.",
       "title": "Sandisk Is Still Up 188% in 2026, 71% Below Its June High. Is a Flash Bust Priced In?",
       "publisher": "TIKR",
       "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-still-188-2026-71-142942299.html",
@@ -2522,6 +2732,300 @@
       "changePct": 7.600831600831609,
       "signal": "peak",
       "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "AAPL",
+      "assetType": "stock",
+      "name": "Apple Inc.",
+      "title": "Apple’s COO Has Now Filed to Sell $39 Million of Stock in 3 Days",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/apple-coo-now-filed-sell-121837915.html",
+      "publishedAt": "2026-11-28T12:18:37.000Z",
+      "sentiment": {
+        "score": 37,
+        "label": "bearish",
+        "positiveHits": 0,
+        "negativeHits": 1
+      },
+      "aiScore": 45,
+      "confidence": 62,
+      "price": 358.54,
+      "changePct": 0.8324427695596031,
+      "signal": "momentum",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "NVDA",
+      "assetType": "stock",
+      "name": "NVIDIA Corporation",
+      "title": "Walmart and Costco Are Beating the S&P 500 and Nasdaq This Year. Here's the Better Buy for 2027.",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/walmart-costco-beating-p-500-180502630.html",
+      "publishedAt": "2026-11-28T18:05:02.000Z",
+      "sentiment": {
+        "score": 76,
+        "label": "bullish",
+        "positiveHits": 2,
+        "negativeHits": 0
+      },
+      "aiScore": 58,
+      "confidence": 72,
+      "price": 150.49,
+      "changePct": 0.7970529135967834,
+      "signal": "momentum",
+      "prediction": "News tone is bullish and price action is already firm. Watch for continuation above $150.62."
+    },
+    {
+      "symbol": "NVDA",
+      "assetType": "stock",
+      "name": "NVIDIA Corporation",
+      "title": "CoreWeave Is Down 40% This Year. Is This a Once-in-a-Lifetime Buying Opportunity?",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/technology/ai/articles/coreweave-down-40-once-lifetime-175002873.html",
+      "publishedAt": "2026-11-28T17:50:02.000Z",
+      "sentiment": {
+        "score": 63,
+        "label": "mixed",
+        "positiveHits": 1,
+        "negativeHits": 0
+      },
+      "aiScore": 58,
+      "confidence": 72,
+      "price": 150.49,
+      "changePct": 0.7970529135967834,
+      "signal": "momentum",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "NVDA",
+      "assetType": "stock",
+      "name": "NVIDIA Corporation",
+      "title": "4 ETFs I'm Holding for the Next 20 Years -- Even If the Market Crashes",
+      "publisher": "Motley Fool",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/4-etfs-im-holding-next-173502105.html",
+      "publishedAt": "2026-11-28T17:35:02.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 58,
+      "confidence": 72,
+      "price": 150.49,
+      "changePct": 0.7970529135967834,
+      "signal": "momentum",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "NVDA",
+      "assetType": "stock",
+      "name": "NVIDIA Corporation",
+      "title": "Jensen Is Back: 5 AI Stocks Poised to Soar After Nvidia’s Shocking Reversal",
+      "publisher": "Insider Monkey",
+      "link": "https://finance.yahoo.com/technology/ai/articles/jensen-back-5-ai-stocks-173347195.html",
+      "publishedAt": "2026-11-28T17:33:47.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 58,
+      "confidence": 72,
+      "price": 150.49,
+      "changePct": 0.7970529135967834,
+      "signal": "momentum",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "TSLA",
+      "assetType": "stock",
+      "name": "Tesla, Inc.",
+      "title": "Dow Jones Futures: What To Do After Big Market Move; Nvidia's Jensen Huang Heads To Capitol Hill",
+      "publisher": "Investor's Business Daily",
+      "link": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-what-to-do.html",
+      "publishedAt": "2026-11-28T14:13:00.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 37,
+      "confidence": 62,
+      "price": 400,
+      "changePct": 5.224391013837011,
+      "signal": "peak",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "GOOGL",
+      "assetType": "stock",
+      "name": "Alphabet Inc.",
+      "title": "“AI Does Not Exist as We Know It Without Reddit”: So Why Is Reddit Down 11% in a Week?",
+      "publisher": "TIKR",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-does-not-exist-know-152016321.html",
+      "publishedAt": "2026-11-28T15:20:16.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 39,
+      "confidence": 62,
+      "price": 274.96,
+      "changePct": 0.6810692054192445,
+      "signal": "momentum",
+      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
+    },
+    {
+      "symbol": "LTC-USD",
+      "assetType": "crypto",
+      "name": "Litecoin USD",
+      "title": "Here Is What $100,000 in These 5 Monthly Dividend Stocks Pays Every Month",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/real-estate/articles/100-000-5-monthly-dividend-150312241.html",
+      "publishedAt": "2026-11-28T15:03:12.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 86,
+      "confidence": 72,
+      "price": 43.608,
+      "changePct": -3.3077258896424393,
+      "signal": "dip",
+      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
+    },
+    {
+      "symbol": "LTC-USD",
+      "assetType": "crypto",
+      "name": "Litecoin USD",
+      "title": "Your Bills Come Every Month. These 5 Dividend Stocks Pay That Way, Too",
+      "publisher": "24/7 Wall St.",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/bills-come-every-month-5-130328800.html",
+      "publishedAt": "2026-11-27T13:03:28.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 86,
+      "confidence": 72,
+      "price": 43.608,
+      "changePct": -3.3077258896424393,
+      "signal": "dip",
+      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
+    },
+    {
+      "symbol": "LTC-USD",
+      "assetType": "crypto",
+      "name": "Litecoin USD",
+      "title": "Huntington Adjusts Price Target on LTC Properties to $50 From $49.50, Maintains Outperform Rating",
+      "publisher": "MT Newswires",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/huntington-adjusts-price-target-ltc-100701188.html",
+      "publishedAt": "2026-11-27T10:07:01.000Z",
+      "sentiment": {
+        "score": 63,
+        "label": "mixed",
+        "positiveHits": 1,
+        "negativeHits": 0
+      },
+      "aiScore": 86,
+      "confidence": 72,
+      "price": 43.608,
+      "changePct": -3.3077258896424393,
+      "signal": "dip",
+      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
+    },
+    {
+      "symbol": "LTC-USD",
+      "assetType": "crypto",
+      "name": "Litecoin USD",
+      "title": "Fidelity Adds Aave, Chainlink and Uniswap to Its Crypto Trading Platform",
+      "publisher": "CryptoProwl",
+      "link": "https://finance.yahoo.com/markets/crypto/articles/fidelity-adds-aave-chainlink-uniswap-161100942.html",
+      "publishedAt": "2026-11-24T16:11:00.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 86,
+      "confidence": 72,
+      "price": 43.608,
+      "changePct": -3.3077258896424393,
+      "signal": "dip",
+      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
+    },
+    {
+      "symbol": "AVAX-USD",
+      "assetType": "crypto",
+      "name": "Avalanche USD",
+      "title": "AVAX One Technology Ltd (AVX) (Q3 2026) Earnings Call Highlights: Revenue Surges Fourfold as ...",
+      "publisher": "GuruFocus.com",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/avax-one-technology-ltd-avx-010110975.html",
+      "publishedAt": "2026-11-20T01:01:10.000Z",
+      "sentiment": {
+        "score": 76,
+        "label": "bullish",
+        "positiveHits": 2,
+        "negativeHits": 0
+      },
+      "aiScore": 85,
+      "confidence": 72,
+      "price": 6.425,
+      "changePct": -2.717102985885412,
+      "signal": "dip",
+      "prediction": "Bullish news is landing during a dip. This can become interesting if buyers reclaim $6.466."
+    },
+    {
+      "symbol": "AVAX-USD",
+      "assetType": "crypto",
+      "name": "Avalanche USD",
+      "title": "Top Premarket Gainers",
+      "publisher": "MT Newswires",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-premarket-gainers-121901288.html",
+      "publishedAt": "2026-11-19T12:19:01.000Z",
+      "sentiment": {
+        "score": 50,
+        "label": "mixed",
+        "positiveHits": 0,
+        "negativeHits": 0
+      },
+      "aiScore": 85,
+      "confidence": 72,
+      "price": 6.425,
+      "changePct": -2.717102985885412,
+      "signal": "dip",
+      "prediction": "The scanner still likes the setup, but the news tone is mixed. Use the trigger and invalidation levels first."
+    },
+    {
+      "symbol": "AVAX-USD",
+      "assetType": "crypto",
+      "name": "Avalanche USD",
+      "title": "AVAX One Repurchases 710,000 Shares After Erasing Convertible Debt",
+      "publisher": "CryptoProwl",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/avax-one-repurchases-710-000-225600866.html",
+      "publishedAt": "2026-11-10T22:56:00.000Z",
+      "sentiment": {
+        "score": 37,
+        "label": "bearish",
+        "positiveHits": 0,
+        "negativeHits": 1
+      },
+      "aiScore": 85,
+      "confidence": 72,
+      "price": 6.425,
+      "changePct": -2.717102985885412,
+      "signal": "dip",
+      "prediction": "Bad news and a falling setup. Wait for a clear bounce before treating it as a dip opportunity."
     },
     {
       "symbol": "MU",
@@ -2734,90 +3238,6 @@
       "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
     },
     {
-      "symbol": "IWM",
-      "assetType": "stock",
-      "name": "iShares Russell 2000 ETF",
-      "title": "Stock Market Today: Markets Off to a Strong Black Friday Start",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-markets-off-150313752.html",
-      "publishedAt": "2026-11-27T15:03:13.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 36,
-      "confidence": 62,
-      "price": 273.79,
-      "changePct": 1.8298806114479174,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "IWM",
-      "assetType": "stock",
-      "name": "iShares Russell 2000 ETF",
-      "title": "iShares Russell 2000 (IWM) Adds Community Financial and Hope Bancorp on Nov. 25",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-iwm-adds-110405784.html",
-      "publishedAt": "2026-11-27T11:04:05.000Z",
-      "sentiment": {
-        "score": 37,
-        "label": "bearish",
-        "positiveHits": 0,
-        "negativeHits": 1
-      },
-      "aiScore": 36,
-      "confidence": 62,
-      "price": 273.79,
-      "changePct": 1.8298806114479174,
-      "signal": "peak",
-      "prediction": "Bearish news plus peak-risk price action. Be careful chasing this until the chart cools down."
-    },
-    {
-      "symbol": "IWM",
-      "assetType": "stock",
-      "name": "iShares Russell 2000 ETF",
-      "title": "How to Turn Small-Cap Volatility Into a 14% Yield with Monthly Payouts",
-      "publisher": "24/7 Wall St.",
-      "link": "https://finance.yahoo.com/markets/options/articles/turn-small-cap-volatility-14-171516538.html",
-      "publishedAt": "2026-11-26T17:15:16.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 36,
-      "confidence": 62,
-      "price": 273.79,
-      "changePct": 1.8298806114479174,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "IWM",
-      "assetType": "stock",
-      "name": "iShares Russell 2000 ETF",
-      "title": "iShares Russell 2000 (IWM) Sells $3.0 Million More Glaukos on Tuesday",
-      "publisher": "GuruFocus.com",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ishares-russell-2000-iwm-sells-110425571.html",
-      "publishedAt": "2026-11-26T11:04:25.000Z",
-      "sentiment": {
-        "score": 37,
-        "label": "bearish",
-        "positiveHits": 0,
-        "negativeHits": 1
-      },
-      "aiScore": 36,
-      "confidence": 62,
-      "price": 273.79,
-      "changePct": 1.8298806114479174,
-      "signal": "peak",
-      "prediction": "Bearish news plus peak-risk price action. Be careful chasing this until the chart cools down."
-    },
-    {
       "symbol": "AAPL",
       "assetType": "stock",
       "name": "Apple Inc.",
@@ -2984,426 +3404,6 @@
       "changePct": 0.5960035107056142,
       "signal": "momentum",
       "prediction": "News tone is bullish and price action is already firm. Watch for continuation above $493.77."
-    },
-    {
-      "symbol": "NVDA",
-      "assetType": "stock",
-      "name": "NVIDIA Corporation",
-      "title": "S&P 500 Market Correction: 3 “Safe” Stocks to Buy Now",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-market-correction-3-102202763.html",
-      "publishedAt": "2026-11-28T10:22:02.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 58,
-      "confidence": 72,
-      "price": 150.49,
-      "changePct": 0.7970529135967834,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "NVDA",
-      "assetType": "stock",
-      "name": "NVIDIA Corporation",
-      "title": "New Credit Cards Offering 4% Cash Back in Bitcoin Are Coming Soon. Do They Deserve a Place In Your Wallet?",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/crypto/articles/credit-cards-offering-4-cash-102002012.html",
-      "publishedAt": "2026-11-28T10:20:02.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 58,
-      "confidence": 72,
-      "price": 150.49,
-      "changePct": 0.7970529135967834,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "NVDA",
-      "assetType": "stock",
-      "name": "NVIDIA Corporation",
-      "title": "Prediction: Here's the Netflix Stock Price I Expect at the End of 2030",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/prediction-heres-netflix-stock-price-100702359.html",
-      "publishedAt": "2026-11-28T10:07:02.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 58,
-      "confidence": 72,
-      "price": 150.49,
-      "changePct": 0.7970529135967834,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "NVDA",
-      "assetType": "stock",
-      "name": "NVIDIA Corporation",
-      "title": "Is Sandisk Stock a Buy After Kioxia and Nvidia Tested Flash Drives as Extra AI Memory?",
-      "publisher": "Motley Fool",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-stock-buy-kioxia-nvidia-093302530.html",
-      "publishedAt": "2026-11-28T09:33:02.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 58,
-      "confidence": 72,
-      "price": 150.49,
-      "changePct": 0.7970529135967834,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "TSLA",
-      "assetType": "stock",
-      "name": "Tesla, Inc.",
-      "title": "Are Goldman Sachs and Morgan Stanley “Over Earning” on the AI Boom? Both Fell 20%+ in 3 Months",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/goldman-sachs-morgan-stanley-over-064505270.html",
-      "publishedAt": "2026-11-28T06:45:05.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 37,
-      "confidence": 62,
-      "price": 400,
-      "changePct": 5.224391013837011,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "TSLA",
-      "assetType": "stock",
-      "name": "Tesla, Inc.",
-      "title": "Tesla Stock And Other Tariff Protected Manufacturers Investors Are Watching",
-      "publisher": "Simply Wall St.",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-other-tariff-protected-051504941.html",
-      "publishedAt": "2026-11-28T05:15:04.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 37,
-      "confidence": 62,
-      "price": 400,
-      "changePct": 5.224391013837011,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "TSLA",
-      "assetType": "stock",
-      "name": "Tesla, Inc.",
-      "title": "Zero To Sixty: Tesla Cybercab Fleet Tops 1,000 In Texas, Lucid Starts Fully Driverless Tests And Chinese EV Maker Posts Stronger Margins",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zero-sixty-tesla-cybercab-fleet-001227502.html",
-      "publishedAt": "2026-11-28T00:12:27.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 37,
-      "confidence": 62,
-      "price": 400,
-      "changePct": 5.224391013837011,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "TSLA",
-      "assetType": "stock",
-      "name": "Tesla, Inc.",
-      "title": "Texas Is Racing to Approve SpaceX’s $24 Billion Starbase Data Center Before Its New Governor Can Halt It",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/texas-racing-approve-spacex-24-232002046.html",
-      "publishedAt": "2026-11-27T23:20:02.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 37,
-      "confidence": 62,
-      "price": 400,
-      "changePct": 5.224391013837011,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "AMZN",
-      "assetType": "stock",
-      "name": "Amazon.com, Inc.",
-      "title": "AXT Inc. (AXTI) Joins the Market’s Biggest Winners",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/axt-inc-axti-joins-market-062350204.html",
-      "publishedAt": "2026-11-28T06:23:50.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 31,
-      "confidence": 62,
-      "price": 254.12,
-      "changePct": 3.96432516466882,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "AMZN",
-      "assetType": "stock",
-      "name": "Amazon.com, Inc.",
-      "title": "BEACN Announces Financial Results for the Third Quarter of 2026",
-      "publisher": "ACCESS Newswire",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/beacn-announces-financial-results-third-035500980.html",
-      "publishedAt": "2026-11-28T03:55:00.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 31,
-      "confidence": 62,
-      "price": 254.12,
-      "changePct": 3.96432516466882,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "AMZN",
-      "assetType": "stock",
-      "name": "Amazon.com, Inc.",
-      "title": "Amazon takes its car store abroad for the first time in 2027",
-      "publisher": "TheStreet",
-      "link": "https://finance.yahoo.com/small-business/articles/amazon-takes-car-store-abroad-030300487.html",
-      "publishedAt": "2026-11-28T03:03:00.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 31,
-      "confidence": 62,
-      "price": 254.12,
-      "changePct": 3.96432516466882,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "AMZN",
-      "assetType": "stock",
-      "name": "Amazon.com, Inc.",
-      "title": "U.S. Black Friday online sales set to exceed $13 billion, Adobe predicts",
-      "publisher": "Investing.com",
-      "link": "https://finance.yahoo.com/economy/articles/u-black-friday-online-sales-012646652.html",
-      "publishedAt": "2026-11-28T01:26:46.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 31,
-      "confidence": 62,
-      "price": 254.12,
-      "changePct": 3.96432516466882,
-      "signal": "peak",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "META",
-      "assetType": "stock",
-      "name": "Meta Platforms, Inc.",
-      "title": "AXT Inc. (AXTI) Joins the Market’s Biggest Winners",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/axt-inc-axti-joins-market-062350204.html",
-      "publishedAt": "2026-11-28T06:23:50.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 55,
-      "confidence": 62,
-      "price": 628.96,
-      "changePct": 3.126793356178991,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "META",
-      "assetType": "stock",
-      "name": "Meta Platforms, Inc.",
-      "title": "Meta’s (META) Muse Could Unlock a New Revenue Stream",
-      "publisher": "TipRanks",
-      "link": "https://finance.yahoo.com/technology/ai/articles/meta-meta-muse-could-unlock-232353308.html",
-      "publishedAt": "2026-11-27T23:23:53.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 55,
-      "confidence": 62,
-      "price": 628.96,
-      "changePct": 3.126793356178991,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "META",
-      "assetType": "stock",
-      "name": "Meta Platforms, Inc.",
-      "title": "5 Best Tech Stocks to Buy for 2027 According to Hedge Funds",
-      "publisher": "Insider Monkey",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/5-best-tech-stocks-buy-030856400.html",
-      "publishedAt": "2026-11-27T21:28:56.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 55,
-      "confidence": 62,
-      "price": 628.96,
-      "changePct": 3.126793356178991,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "META",
-      "assetType": "stock",
-      "name": "Meta Platforms, Inc.",
-      "title": "Jensen Huang Is Back. Nvidia’s (NVDA) Bull Case Remains",
-      "publisher": "TipRanks",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-back-nvidia-nvda-210600721.html",
-      "publishedAt": "2026-11-27T21:06:00.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 55,
-      "confidence": 62,
-      "price": 628.96,
-      "changePct": 3.126793356178991,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "GOOGL",
-      "assetType": "stock",
-      "name": "Alphabet Inc.",
-      "title": "Elon Musk Says GOOGL Has ‘Expressed Interest’ In Renting More Compute From SPCX",
-      "publisher": "Stocktwits",
-      "link": "https://finance.yahoo.com/technology/ai/articles/elon-musk-says-googl-expressed-074829378.html",
-      "publishedAt": "2026-11-28T07:48:29.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 39,
-      "confidence": 62,
-      "price": 274.96,
-      "changePct": 0.6810692054192445,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "GOOGL",
-      "assetType": "stock",
-      "name": "Alphabet Inc.",
-      "title": "SpaceX Is “a CoreWeave With Some Rockets,” per Patrick Boyle. Its AI Unit Is Now Over Half of Sales",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/technology/ai/articles/spacex-coreweave-rockets-per-patrick-061154890.html",
-      "publishedAt": "2026-11-28T06:11:54.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 39,
-      "confidence": 62,
-      "price": 274.96,
-      "changePct": 0.6810692054192445,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "GOOGL",
-      "assetType": "stock",
-      "name": "Alphabet Inc.",
-      "title": "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/technology/articles/plot-twist-nvidia-vera-rubin-232355877.html",
-      "publishedAt": "2026-11-27T23:23:55.000Z",
-      "sentiment": {
-        "score": 50,
-        "label": "mixed",
-        "positiveHits": 0,
-        "negativeHits": 0
-      },
-      "aiScore": 39,
-      "confidence": 62,
-      "price": 274.96,
-      "changePct": 0.6810692054192445,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
-    },
-    {
-      "symbol": "GOOGL",
-      "assetType": "stock",
-      "name": "Alphabet Inc.",
-      "title": "Amazon Hits Its Lowest P/E Ever. Jim Cramer Predicts It Will “Prove to Be the Winner”",
-      "publisher": "TIKR",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-hits-lowest-p-e-232241068.html",
-      "publishedAt": "2026-11-27T23:22:41.000Z",
-      "sentiment": {
-        "score": 63,
-        "label": "mixed",
-        "positiveHits": 1,
-        "negativeHits": 0
-      },
-      "aiScore": 39,
-      "confidence": 62,
-      "price": 274.96,
-      "changePct": 0.6810692054192445,
-      "signal": "momentum",
-      "prediction": "News impact looks mixed. Keep it on watch and wait for price confirmation."
     }
   ]
 }
