@@ -1,7 +1,165 @@
 {
-  "updatedAt": "2026-12-08T11:20:57.435Z",
+  "updatedAt": "2026-12-08T22:28:47.772Z",
   "maxHistoryRows": 5000,
   "runs": [
+    {
+      "timestamp": "2026-12-08T22:28:47.772Z",
+      "totalRecords": 180,
+      "stockRecords": 168,
+      "cryptoRecords": 12,
+      "stockAverageMove": 0.3688554486066734,
+      "cryptoAverageMove": -0.04165134242579451,
+      "advancers": 92,
+      "decliners": 88,
+      "topGainers": [
+        {
+          "symbol": "CMCSA",
+          "assetType": "stock",
+          "price": 27.31,
+          "changePct": 8.545310015898245,
+          "rsi": 65.5999755859375
+        },
+        {
+          "symbol": "DDOG",
+          "assetType": "stock",
+          "price": 188.88,
+          "changePct": 8.153916628492905,
+          "rsi": 40.380056975926585
+        },
+        {
+          "symbol": "OKTA",
+          "assetType": "stock",
+          "price": 223.47,
+          "changePct": 7.056625467088239,
+          "rsi": 55.6957258100459
+        },
+        {
+          "symbol": "CDNS",
+          "assetType": "stock",
+          "price": 307,
+          "changePct": 5.810987798993594,
+          "rsi": 65.52916546597739
+        },
+        {
+          "symbol": "SNOW",
+          "assetType": "stock",
+          "price": 298.28,
+          "changePct": 5.574629242912257,
+          "rsi": 41.26909539050794
+        }
+      ],
+      "topLosers": [
+        {
+          "symbol": "BMY",
+          "assetType": "stock",
+          "price": 62.08,
+          "changePct": -4.0346266810944496,
+          "rsi": 7.415381631267579
+        },
+        {
+          "symbol": "SMCI",
+          "assetType": "stock",
+          "price": 22.34,
+          "changePct": -3.2062391681109124,
+          "rsi": 58.24187801299518
+        },
+        {
+          "symbol": "LUV",
+          "assetType": "stock",
+          "price": 44.11,
+          "changePct": -2.969643642762872,
+          "rsi": 48.1817740447638
+        },
+        {
+          "symbol": "TGT",
+          "assetType": "stock",
+          "price": 173.68,
+          "changePct": -2.80917739227755,
+          "rsi": 37.735577449055384
+        },
+        {
+          "symbol": "F",
+          "assetType": "stock",
+          "price": 11.79,
+          "changePct": -2.642444260941373,
+          "rsi": 42.85719151371069
+        }
+      ],
+      "cryptoGainers": [
+        {
+          "symbol": "AVAX-USD",
+          "assetType": "crypto",
+          "price": 5.686,
+          "changePct": 1.8913697508069613,
+          "rsi": 36.47052883725367
+        },
+        {
+          "symbol": "SOL-USD",
+          "assetType": "crypto",
+          "price": 59.67,
+          "changePct": 0.7309178553292016,
+          "rsi": 37.81503446065074
+        },
+        {
+          "symbol": "BCH-USD",
+          "assetType": "crypto",
+          "price": 187.13,
+          "changePct": 0.6756290733871697,
+          "rsi": 44.615550745799155
+        },
+        {
+          "symbol": "LTC-USD",
+          "assetType": "crypto",
+          "price": 35.193,
+          "changePct": 0.3275490789096759,
+          "rsi": 42.99735003098754
+        },
+        {
+          "symbol": "XRP-USD",
+          "assetType": "crypto",
+          "price": 0.7902,
+          "changePct": 0.30344521263219465,
+          "rsi": 46.78904600982098
+        }
+      ],
+      "cryptoLosers": [
+        {
+          "symbol": "LINK-USD",
+          "assetType": "crypto",
+          "price": 7.309,
+          "changePct": -1.5555462829413447,
+          "rsi": 45.57822246586718
+        },
+        {
+          "symbol": "ADA-USD",
+          "assetType": "crypto",
+          "price": 0.12812,
+          "changePct": -0.9225370759435039,
+          "rsi": 24.766560130350314
+        },
+        {
+          "symbol": "ETH-USD",
+          "assetType": "crypto",
+          "price": 1430.83,
+          "changePct": -0.7729739764757654,
+          "rsi": 44.99982048612358
+        },
+        {
+          "symbol": "BNB-USD",
+          "assetType": "crypto",
+          "price": 447.64,
+          "changePct": -0.6383504314731511,
+          "rsi": 57.825383099384624
+        },
+        {
+          "symbol": "DOT-USD",
+          "assetType": "crypto",
+          "price": 0.5261,
+          "changePct": -0.3560684319141791,
+          "rsi": 30.534170534170528
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-08T11:20:57.435Z",
       "totalRecords": 180,
@@ -47241,164 +47399,6 @@
           "price": 308.95,
           "changePct": -0.4569507645805095,
           "rsi": 47.301650350463326
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-09-29T18:15:00.837Z",
-      "totalRecords": 181,
-      "stockRecords": 169,
-      "cryptoRecords": 12,
-      "stockAverageMove": -0.1737851409537881,
-      "cryptoAverageMove": -0.704618360038098,
-      "advancers": 57,
-      "decliners": 124,
-      "topGainers": [
-        {
-          "symbol": "AVAX-USD",
-          "assetType": "crypto",
-          "price": 11.192,
-          "changePct": 5.635301671750376,
-          "rsi": 56.790152527506166
-        },
-        {
-          "symbol": "ARM",
-          "assetType": "stock",
-          "price": 297.11,
-          "changePct": 4.863586630430957,
-          "rsi": 48.87100108218529
-        },
-        {
-          "symbol": "MRVL",
-          "assetType": "stock",
-          "price": 262.825,
-          "changePct": 4.337038507344177,
-          "rsi": 57.011208657721824
-        },
-        {
-          "symbol": "ORCL",
-          "assetType": "stock",
-          "price": 138.23,
-          "changePct": 4.245852187028654,
-          "rsi": 65.68524928197954
-        },
-        {
-          "symbol": "AMAT",
-          "assetType": "stock",
-          "price": 504.99,
-          "changePct": 3.7451721587640763,
-          "rsi": 82.68938828031249
-        }
-      ],
-      "topLosers": [
-        {
-          "symbol": "LINK-USD",
-          "assetType": "crypto",
-          "price": 14.631,
-          "changePct": -5.2867362978435954,
-          "rsi": 38.15452450431296
-        },
-        {
-          "symbol": "LULU",
-          "assetType": "stock",
-          "price": 96.96,
-          "changePct": -3.599125074567513,
-          "rsi": 35.11722546713055
-        },
-        {
-          "symbol": "TEAM",
-          "assetType": "stock",
-          "price": 173.36,
-          "changePct": -2.901310630670986,
-          "rsi": 36.639820379348095
-        },
-        {
-          "symbol": "LTC-USD",
-          "assetType": "crypto",
-          "price": 67.244,
-          "changePct": -2.8575853253759576,
-          "rsi": 42.29750150499412
-        },
-        {
-          "symbol": "SLB",
-          "assetType": "stock",
-          "price": 50.05,
-          "changePct": -2.796659545542833,
-          "rsi": 42.27620087336245
-        }
-      ],
-      "cryptoGainers": [
-        {
-          "symbol": "AVAX-USD",
-          "assetType": "crypto",
-          "price": 11.192,
-          "changePct": 5.635301671750376,
-          "rsi": 56.790152527506166
-        },
-        {
-          "symbol": "BTC-USD",
-          "assetType": "crypto",
-          "price": 83397.9,
-          "changePct": -0.10791970103488624,
-          "rsi": 67.96616874993316
-        },
-        {
-          "symbol": "ETH-USD",
-          "assetType": "crypto",
-          "price": 2683.29,
-          "changePct": -0.16089734304510214,
-          "rsi": 58.421399437822686
-        },
-        {
-          "symbol": "DOGE-USD",
-          "assetType": "crypto",
-          "price": 0.09366,
-          "changePct": -0.22857095377375483,
-          "rsi": 51.58366006681882
-        },
-        {
-          "symbol": "SOL-USD",
-          "assetType": "crypto",
-          "price": 118.41,
-          "changePct": -0.35601203907398044,
-          "rsi": 56.85294914991673
-        }
-      ],
-      "cryptoLosers": [
-        {
-          "symbol": "LINK-USD",
-          "assetType": "crypto",
-          "price": 14.631,
-          "changePct": -5.2867362978435954,
-          "rsi": 38.15452450431296
-        },
-        {
-          "symbol": "LTC-USD",
-          "assetType": "crypto",
-          "price": 67.244,
-          "changePct": -2.8575853253759576,
-          "rsi": 42.29750150499412
-        },
-        {
-          "symbol": "ADA-USD",
-          "assetType": "crypto",
-          "price": 0.24292,
-          "changePct": -1.699197277554985,
-          "rsi": 56.99998261521765
-        },
-        {
-          "symbol": "BCH-USD",
-          "assetType": "crypto",
-          "price": 306.17,
-          "changePct": -1.3526609988399803,
-          "rsi": 43.57144414168937
-        },
-        {
-          "symbol": "BNB-USD",
-          "assetType": "crypto",
-          "price": 754.24,
-          "changePct": -1.2497967852949063,
-          "rsi": 51.31561655837045
         }
       ]
     }
