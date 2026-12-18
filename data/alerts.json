@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T18:26:45.051Z",
+  "updatedAt": "2026-12-18T22:16:15.057Z",
   "sent": {
-    "NVO": "2026-06-09T08:22:30.245Z",
+    "NVO": "2026-12-18T22:16:15.057Z",
     "AAPL": "2026-06-26T05:51:49.935Z",
     "SOL-USD": "2026-12-11T19:49:37.846Z",
     "ADA-USD": "2026-12-04T17:57:34.205Z",
@@ -147,22 +147,30 @@
   "lastCandidates": [
     {
       "symbol": "NKE",
-      "aiScore": 94,
+      "aiScore": 99,
+      "confidence": 82,
+      "price": 31.75,
+      "changePct": -6.645104381064387,
+      "rsi": 11.472329136058036
+    },
+    {
+      "symbol": "NVO",
+      "aiScore": 99,
       "confidence": 72,
-      "price": 32.355,
-      "changePct": -4.866215818876805,
-      "rsi": 31.01758654482083
+      "price": 38.49,
+      "changePct": -4.277542899776172,
+      "rsi": 25.638143453940387
     }
   ],
   "lastFired": [
     {
-      "symbol": "NKE",
-      "timestamp": "2026-12-18T18:26:45.051Z",
-      "aiScore": 94,
+      "symbol": "NVO",
+      "timestamp": "2026-12-18T22:16:15.057Z",
+      "aiScore": 99,
       "confidence": 72,
-      "price": 32.355,
-      "changePct": -4.866215818876805,
-      "rsi": 31.01758654482083
+      "price": 38.49,
+      "changePct": -4.277542899776172,
+      "rsi": 25.638143453940387
     }
   ]
 }
